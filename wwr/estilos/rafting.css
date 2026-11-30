@@ -1,14 +1,14 @@
 :root {
-    --cor-primaria: #055a05;
+    --cor-primaria: #004000;
     /* verde-floresta */
 
     --cor-secundaria: #f4a261;
     /* bege médio */
 
-    --cor-destaque1: #264653;
+    --cor-destaque1: #48b170;
     /* azul-escuro acinzentado*/
 
-    --cor-destaque2: #e9c46a;
+    --cor-destaque2: #cdefd6;
     /* amarelo-claro dourado */
 
     --fonte-titulo: "Times New Roman", "Georgia", serif;
@@ -28,26 +28,38 @@ body {
     position: relative;
 }
 
-header,
+/*header,
 main,
 footer {
     width: 840px;
     margin: 0;
     margin: 0 auto
-}
+}*/
 
 header {
-    background-color: var(--cor-primaria);
-    color: var(--cor-destaque2);
-    padding: 28px 8%;
+    display: grid;
+    grid-template-columns: 100px 600px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 1rem;
     position: sticky;
     top: 0;
+    z-index: 1;
+    background-color: var(--cor-primaria);
+    /*  color: var(--cor-destaque2);*/
+
 }
 
-#nav_list {
+#nav-list {
     display: flex;
     list-style: none;
     gap: 45px;
+}
+
+#nav-list a:hover {
+    color: rgb(178, 195, 195);
+    transition: 0.3s color;
 }
 
 h1,
@@ -65,6 +77,16 @@ article {
     padding: 8px;
 }
 
+.redes-sociais {
+    display: flex;
+    gap: 1rem;
+}
+
+.redes-sociais img {
+    width: 25px;
+
+}
+
 .redes-sociais a {
     text-decoration: none;
 }
@@ -76,6 +98,7 @@ article {
 .hero img {
     position: relative;
     width: 840px;
+    left: 200px;
     height: auto;
     display: block;
     margin: 5px 5px 5px 5px;
@@ -83,13 +106,13 @@ article {
     margin: 0 0 15px 15px;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
+    left: 50px;
     text-align: center;
     padding: 16px;
-    opacity: 0.7;
     background-color: var(--cor-destaque1);
     color: #fff;
     clear: right
@@ -99,9 +122,6 @@ h1 {
     display: flex;
     position: absolute;
     bottom: 15px;
-    left: 0;
-    right: 0;
-    opacity: 0.8;
     background-color: var(--cor-destaque2);
 }
 
@@ -112,6 +132,27 @@ h1 {
 }
 
 footer {
+    display: flex;
     background-color: var(--cor-secundaria);
     color: #fff;
+}
+
+.aventuras {
+    display: grid;
+    gap: 1rem;
+
+}
+
+.aventuras img {
+    max-width: 100%;
+
+}
+
+.aventuras h2 {
+    grid-column: 1/6;
+
+}
+
+.aventuras figure {
+    grid-row: 2/3;
 }

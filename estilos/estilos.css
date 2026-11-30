@@ -61,7 +61,6 @@ main {
     grid-column: 2/3;
 }
 
-/* CADE MEU h1 DO TITULO NO HTML? */
 h1 {
     color: darkblue;
     border-bottom: 1pix solid rgb(50, 50, 170);
@@ -85,14 +84,18 @@ main p {
 aside {
     position: relative;
     width: 20rem;
-    text-align: center;
     grid-row: 1;
+    text-align: center;
+
 }
 
 aside h2 {
     position: absolute;
-    top: 20px;
+    top: 8px;
     left: 85px;
+    color: #fff;
+    font-size: 1rem;
+
 }
 
 aside img {
@@ -113,14 +116,13 @@ footer {
 
 /* Seletores de Classe */
 .caixa {
-    clear: both margin: 1rem;
+    clear: both margin 1rem;
     padding: 1rem;
     border: 1px solid rbg(0 0 0/ 0.2);
     background-color: #eee;
     color: #333;
-}
 
-/*text-align: center;*/
+}
 
 header,
 footer,
