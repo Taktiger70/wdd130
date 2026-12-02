@@ -1,5 +1,5 @@
 :root {
-    --cor-primaria: #004000;
+    --cor-primaria: #237623;
     /* verde-floresta */
 
     --cor-secundaria: #f4a261;
@@ -28,13 +28,14 @@ body {
     position: relative;
 }
 
-/*header,
+header,
 main,
 footer {
-    width: 840px;
+    width: 100%;
+    ;
     margin: 0;
     margin: 0 auto
-}*/
+}
 
 header {
     display: grid;
@@ -52,7 +53,7 @@ header {
 }
 
 #nav-list {
-    display: flex;
+    display: flex;     /* esse é um conteiner pai*/
     list-style: none;
     gap: 45px;
 }
@@ -73,18 +74,17 @@ nav,
 p,
 section,
 article {
-    margin: 15px;
+    margin: 8px;
     padding: 8px;
 }
 
 .redes-sociais {
-    display: flex;
+    display: flex;    /* esse é um container pai*/
     gap: 1rem;
 }
 
 .redes-sociais img {
     width: 25px;
-
 }
 
 .redes-sociais a {
@@ -119,7 +119,7 @@ article {
 }
 
 .hero article {
-    display: flex;
+    display: flex;   /* esse é um conteiner pai */
     position: absolute;
     bottom: 15px;
     background-color: var(--cor-destaque2);
